@@ -1,792 +1,552 @@
 {
   "municipio": "Huauchinango",
-  "actualizado": "2026-12-02T04:19:51+00:00",
+  "actualizado": "2026-12-03T04:52:26+00:00",
   "datos": [
     {
-      "hloc": "20261130T18",
-      "temp": "11.0",
-      "hr": "93.5",
-      "velvien": "1.0",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "1.1",
-      "dirvieng": "102.5"
-    },
-    {
-      "hloc": "20261130T19",
-      "temp": "10.5",
-      "hr": "94.6",
-      "velvien": "3.7",
-      "desciel": "Poco nuboso",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "238.2"
-    },
-    {
-      "hloc": "20261130T20",
-      "temp": "10.5",
-      "hr": "93.9",
-      "velvien": "5.0",
-      "desciel": "Poco nuboso",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "219.7"
-    },
-    {
-      "hloc": "20261130T21",
-      "temp": "10.6",
-      "hr": "92.7",
-      "velvien": "5.5",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.4",
-      "dirvieng": "221.4"
-    },
-    {
-      "hloc": "20261130T22",
-      "temp": "10.7",
-      "hr": "91.2",
-      "velvien": "5.9",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "228.1"
-    },
-    {
-      "hloc": "20261130T23",
-      "temp": "10.8",
-      "hr": "89.9",
-      "velvien": "6.3",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "227.8"
-    },
-    {
-      "hloc": "20261201T00",
-      "temp": "10.8",
-      "hr": "88.6",
-      "velvien": "6.9",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "229.5"
-    },
-    {
-      "hloc": "20261201T01",
-      "temp": "10.9",
-      "hr": "87.3",
-      "velvien": "7.4",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.0",
-      "dirvieng": "230.5"
-    },
-    {
-      "hloc": "20261201T02",
-      "temp": "10.9",
-      "hr": "86.0",
-      "velvien": "8.0",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.1",
-      "dirvieng": "228.3"
-    },
-    {
-      "hloc": "20261201T03",
-      "temp": "10.9",
-      "hr": "84.9",
-      "velvien": "8.0",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.1",
-      "dirvieng": "230.5"
-    },
-    {
-      "hloc": "20261201T04",
-      "temp": "10.8",
-      "hr": "83.9",
-      "velvien": "8.2",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.0",
-      "dirvieng": "227.7"
-    },
-    {
-      "hloc": "20261201T05",
-      "temp": "10.7",
-      "hr": "83.0",
-      "velvien": "8.3",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.0",
-      "dirvieng": "230.6"
-    },
-    {
-      "hloc": "20261201T06",
-      "temp": "10.6",
-      "hr": "82.1",
-      "velvien": "8.6",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.4",
-      "dirvieng": "227.0"
-    },
-    {
-      "hloc": "20261201T07",
-      "temp": "10.7",
-      "hr": "80.6",
-      "velvien": "8.9",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.8",
-      "dirvieng": "228.0"
-    },
-    {
-      "hloc": "20261201T08",
-      "temp": "13.4",
-      "hr": "73.6",
-      "velvien": "6.1",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "230.8"
-    },
-    {
-      "hloc": "20261201T09",
-      "temp": "16.9",
-      "hr": "60.2",
-      "velvien": "0.6",
+      "hloc": "20261201T18",
+      "temp": "13.5",
+      "hr": "97.3",
+      "velvien": "1.9",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "1.5",
-      "dirvieng": "39.3"
-    },
-    {
-      "hloc": "20261201T10",
-      "temp": "18.7",
-      "hr": "54.6",
-      "velvien": "4.7",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "2.5",
-      "dirvieng": "50.8"
-    },
-    {
-      "hloc": "20261201T11",
-      "temp": "19.7",
-      "hr": "52.7",
-      "velvien": "7.2",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "50.5"
-    },
-    {
-      "hloc": "20261201T12",
-      "temp": "20.3",
-      "hr": "52.6",
-      "velvien": "8.9",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.3",
-      "dirvieng": "52.0"
-    },
-    {
-      "hloc": "20261201T13",
-      "temp": "20.5",
-      "hr": "54.6",
-      "velvien": "10.1",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "52.5"
-    },
-    {
-      "hloc": "20261201T14",
-      "temp": "20.2",
-      "hr": "58.5",
-      "velvien": "10.5",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.4",
-      "dirvieng": "51.0"
-    },
-    {
-      "hloc": "20261201T15",
-      "temp": "19.4",
-      "hr": "64.2",
-      "velvien": "9.9",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "49.4"
-    },
-    {
-      "hloc": "20261201T16",
-      "temp": "18.0",
-      "hr": "72.8",
-      "velvien": "8.7",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.1",
-      "dirvieng": "51.3"
-    },
-    {
-      "hloc": "20261201T17",
-      "temp": "16.2",
-      "hr": "84.3",
-      "velvien": "6.0",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.0",
-      "dirvieng": "59.0"
-    },
-    {
-      "hloc": "20261201T18",
-      "temp": "13.0",
-      "hr": "96.7",
-      "velvien": "1.2",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "1.1",
-      "dirvieng": "146.0"
+      "dirvieng": "97.6"
     },
     {
       "hloc": "20261201T19",
-      "temp": "12.7",
-      "hr": "96.0",
-      "velvien": "3.6",
-      "desciel": "Poco nuboso",
+      "temp": "13.5",
+      "hr": "95.3",
+      "velvien": "1.7",
+      "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "213.4"
+      "raf": "1.4",
+      "dirvieng": "189.2"
     },
     {
       "hloc": "20261201T20",
-      "temp": "12.7",
-      "hr": "94.6",
-      "velvien": "4.7",
-      "desciel": "Despejado",
+      "temp": "13.5",
+      "hr": "93.6",
+      "velvien": "2.1",
+      "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "4.3",
-      "dirvieng": "213.5"
+      "raf": "2.2",
+      "dirvieng": "200.5"
     },
     {
       "hloc": "20261201T21",
-      "temp": "12.5",
-      "hr": "93.4",
-      "velvien": "5.5",
-      "desciel": "Despejado",
+      "temp": "13.6",
+      "hr": "91.4",
+      "velvien": "3.3",
+      "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "5.0",
-      "dirvieng": "210.2"
+      "raf": "2.5",
+      "dirvieng": "197.3"
     },
     {
       "hloc": "20261201T22",
-      "temp": "12.4",
-      "hr": "91.1",
-      "velvien": "5.9",
-      "desciel": "Despejado",
+      "temp": "12.6",
+      "hr": "92.5",
+      "velvien": "4.6",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
-      "raf": "5.0",
-      "dirvieng": "215.0"
+      "raf": "3.2",
+      "dirvieng": "210.6"
     },
     {
       "hloc": "20261201T23",
-      "temp": "12.3",
-      "hr": "88.6",
-      "velvien": "6.8",
-      "desciel": "Despejado",
+      "temp": "12.1",
+      "hr": "89.9",
+      "velvien": "6.7",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "5.4",
-      "dirvieng": "218.4"
+      "dirvieng": "218.3"
     },
     {
       "hloc": "20261202T00",
-      "temp": "12.1",
-      "hr": "85.9",
-      "velvien": "7.3",
-      "desciel": "Despejado",
+      "temp": "11.9",
+      "hr": "85.5",
+      "velvien": "7.2",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "5.4",
-      "dirvieng": "221.6"
+      "dirvieng": "220.5"
     },
     {
       "hloc": "20261202T01",
-      "temp": "11.9",
-      "hr": "84.0",
-      "velvien": "7.9",
+      "temp": "11.7",
+      "hr": "82.0",
+      "velvien": "7.7",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "5.8",
-      "dirvieng": "225.7"
+      "dirvieng": "223.3"
     },
     {
       "hloc": "20261202T02",
-      "temp": "11.8",
-      "hr": "82.8",
-      "velvien": "8.1",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.8",
-      "dirvieng": "228.7"
-    },
-    {
-      "hloc": "20261202T03",
-      "temp": "11.7",
-      "hr": "81.6",
-      "velvien": "8.7",
+      "temp": "11.6",
+      "hr": "79.5",
+      "velvien": "8.5",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "6.1",
-      "dirvieng": "227.4"
+      "dirvieng": "226.3"
+    },
+    {
+      "hloc": "20261202T03",
+      "temp": "11.6",
+      "hr": "77.8",
+      "velvien": "8.9",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "6.5",
+      "dirvieng": "225.7"
     },
     {
       "hloc": "20261202T04",
       "temp": "11.7",
-      "hr": "80.5",
-      "velvien": "8.7",
+      "hr": "76.7",
+      "velvien": "9.0",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "6.1",
-      "dirvieng": "228.2"
+      "dirvieng": "226.2"
     },
     {
       "hloc": "20261202T05",
       "temp": "11.6",
-      "hr": "79.3",
-      "velvien": "8.7",
+      "hr": "77.2",
+      "velvien": "9.0",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "6.1",
-      "dirvieng": "226.8"
+      "dirvieng": "224.0"
     },
     {
       "hloc": "20261202T06",
-      "temp": "11.5",
-      "hr": "77.9",
-      "velvien": "9.1",
+      "temp": "11.6",
+      "hr": "77.4",
+      "velvien": "9.3",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "226.4"
+      "raf": "6.1",
+      "dirvieng": "225.3"
     },
     {
       "hloc": "20261202T07",
-      "temp": "11.5",
-      "hr": "76.3",
-      "velvien": "9.4",
+      "temp": "11.6",
+      "hr": "77.2",
+      "velvien": "9.3",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "227.3"
+      "raf": "6.1",
+      "dirvieng": "226.9"
     },
     {
       "hloc": "20261202T08",
-      "temp": "14.1",
-      "hr": "70.7",
-      "velvien": "6.7",
-      "desciel": "Poco nuboso",
+      "temp": "14.2",
+      "hr": "72.4",
+      "velvien": "6.2",
+      "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "228.5"
+      "raf": "4.3",
+      "dirvieng": "225.6"
     },
     {
       "hloc": "20261202T09",
-      "temp": "17.7",
-      "hr": "57.1",
-      "velvien": "0.8",
-      "desciel": "Poco nuboso",
+      "temp": "17.5",
+      "hr": "59.3",
+      "velvien": "1.3",
+      "desciel": "Medio nublado",
       "probprec": "0.0",
       "raf": "1.5",
-      "dirvieng": "71.0"
+      "dirvieng": "60.6"
     },
     {
       "hloc": "20261202T10",
-      "temp": "19.3",
-      "hr": "53.2",
-      "velvien": "4.9",
-      "desciel": "Poco nuboso",
+      "temp": "19.2",
+      "hr": "54.3",
+      "velvien": "4.6",
+      "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "54.7"
+      "raf": "3.3",
+      "dirvieng": "59.1"
     },
     {
       "hloc": "20261202T11",
-      "temp": "20.3",
-      "hr": "51.8",
-      "velvien": "7.3",
+      "temp": "20.4",
+      "hr": "52.4",
+      "velvien": "7.6",
       "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "3.7",
-      "dirvieng": "49.5"
+      "raf": "3.6",
+      "dirvieng": "47.2"
     },
     {
       "hloc": "20261202T12",
-      "temp": "21.0",
-      "hr": "52.1",
-      "velvien": "8.7",
+      "temp": "20.9",
+      "hr": "53.4",
+      "velvien": "9.2",
       "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "4.4",
-      "dirvieng": "46.6"
+      "raf": "4.0",
+      "dirvieng": "45.5"
     },
     {
       "hloc": "20261202T13",
-      "temp": "21.4",
-      "hr": "53.3",
-      "velvien": "9.5",
+      "temp": "21.2",
+      "hr": "55.5",
+      "velvien": "9.7",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "4.3",
-      "dirvieng": "50.6"
+      "raf": "4.7",
+      "dirvieng": "51.6"
     },
     {
       "hloc": "20261202T14",
-      "temp": "21.2",
-      "hr": "57.5",
-      "velvien": "10.1",
-      "desciel": "Cielo nublado",
+      "temp": "21.1",
+      "hr": "59.0",
+      "velvien": "10.4",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "49.4"
+      "raf": "4.7",
+      "dirvieng": "46.4"
     },
     {
       "hloc": "20261202T15",
-      "temp": "20.4",
-      "hr": "64.3",
-      "velvien": "9.6",
-      "desciel": "Cielo nublado",
+      "temp": "20.2",
+      "hr": "66.5",
+      "velvien": "10.3",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "47.8"
+      "raf": "5.1",
+      "dirvieng": "43.6"
     },
     {
       "hloc": "20261202T16",
-      "temp": "19.2",
-      "hr": "72.3",
-      "velvien": "8.4",
-      "desciel": "Cielo nublado",
+      "temp": "19.0",
+      "hr": "74.8",
+      "velvien": "8.3",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "3.6",
-      "dirvieng": "48.4"
+      "dirvieng": "49.4"
     },
     {
       "hloc": "20261202T17",
       "temp": "17.4",
-      "hr": "84.5",
-      "velvien": "5.5",
-      "desciel": "Cielo nublado",
+      "hr": "85.5",
+      "velvien": "5.4",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "4.7",
-      "dirvieng": "55.7"
+      "dirvieng": "60.9"
     },
     {
       "hloc": "20261202T18",
-      "temp": "14.6",
-      "hr": "96.0",
+      "temp": "14.8",
+      "hr": "96.4",
       "velvien": "2.8",
-      "desciel": "Cielo nublado",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
-      "raf": "2.5",
-      "dirvieng": "178.7"
+      "raf": "2.9",
+      "dirvieng": "178.2"
     },
     {
       "hloc": "20261202T19",
-      "temp": "14.3",
-      "hr": "94.4",
-      "velvien": "6.5",
-      "desciel": "Cielo nublado",
+      "temp": "14.6",
+      "hr": "94.7",
+      "velvien": "6.4",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
-      "raf": "5.0",
-      "dirvieng": "217.8"
+      "raf": "5.1",
+      "dirvieng": "219.0"
     },
     {
       "hloc": "20261202T20",
-      "temp": "14.3",
-      "hr": "90.5",
-      "velvien": "7.5",
-      "desciel": "Cielo nublado",
+      "temp": "14.5",
+      "hr": "90.9",
+      "velvien": "7.3",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "5.4",
-      "dirvieng": "219.9"
+      "raf": "5.5",
+      "dirvieng": "222.0"
     },
     {
       "hloc": "20261202T21",
-      "temp": "14.2",
-      "hr": "85.8",
-      "velvien": "8.5",
-      "desciel": "Cielo nublado",
+      "temp": "14.3",
+      "hr": "87.1",
+      "velvien": "7.6",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "6.2",
-      "dirvieng": "220.2"
+      "raf": "5.5",
+      "dirvieng": "222.5"
     },
     {
       "hloc": "20261202T22",
       "temp": "14.1",
-      "hr": "81.2",
-      "velvien": "9.3",
-      "desciel": "Cielo nublado",
+      "hr": "84.1",
+      "velvien": "8.1",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "223.9"
+      "raf": "5.8",
+      "dirvieng": "226.2"
     },
     {
       "hloc": "20261202T23",
-      "temp": "13.9",
-      "hr": "76.5",
-      "velvien": "10.3",
-      "desciel": "Medio nublado",
+      "temp": "13.8",
+      "hr": "81.4",
+      "velvien": "8.9",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "221.3"
+      "raf": "6.2",
+      "dirvieng": "227.2"
     },
     {
       "hloc": "20261203T00",
       "temp": "13.6",
-      "hr": "72.6",
-      "velvien": "10.5",
-      "desciel": "Medio nublado",
+      "hr": "79.1",
+      "velvien": "9.4",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "226.0"
+      "raf": "6.1",
+      "dirvieng": "225.5"
     },
     {
       "hloc": "20261203T01",
-      "temp": "13.3",
-      "hr": "69.0",
-      "velvien": "11.3",
+      "temp": "13.4",
+      "hr": "77.0",
+      "velvien": "10.0",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "7.6",
-      "dirvieng": "226.7"
+      "raf": "6.5",
+      "dirvieng": "228.3"
     },
     {
       "hloc": "20261203T02",
-      "temp": "13.0",
-      "hr": "66.2",
-      "velvien": "11.3",
-      "desciel": "Poco nuboso",
+      "temp": "13.3",
+      "hr": "74.5",
+      "velvien": "10.7",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "7.6",
-      "dirvieng": "228.8"
+      "raf": "6.8",
+      "dirvieng": "228.1"
     },
     {
       "hloc": "20261203T03",
-      "temp": "12.8",
-      "hr": "63.9",
-      "velvien": "12.0",
-      "desciel": "Medio nublado",
+      "temp": "13.2",
+      "hr": "72.5",
+      "velvien": "11.2",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "8.3",
-      "dirvieng": "228.5"
+      "raf": "7.9",
+      "dirvieng": "227.6"
     },
     {
       "hloc": "20261203T04",
-      "temp": "12.6",
-      "hr": "61.8",
-      "velvien": "12.4",
-      "desciel": "Medio nublado",
+      "temp": "13.1",
+      "hr": "70.7",
+      "velvien": "11.8",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "9.1",
-      "dirvieng": "227.4"
+      "raf": "9.0",
+      "dirvieng": "228.2"
     },
     {
       "hloc": "20261203T05",
-      "temp": "12.5",
-      "hr": "59.6",
-      "velvien": "12.9",
-      "desciel": "Medio nublado",
+      "temp": "13.0",
+      "hr": "69.4",
+      "velvien": "12.1",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "9.4",
-      "dirvieng": "226.8"
+      "raf": "9.0",
+      "dirvieng": "228.0"
     },
     {
       "hloc": "20261203T06",
-      "temp": "12.5",
-      "hr": "57.0",
-      "velvien": "13.5",
-      "desciel": "Medio nublado",
+      "temp": "13.0",
+      "hr": "68.1",
+      "velvien": "12.6",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "10.1",
-      "dirvieng": "226.0"
+      "raf": "9.4",
+      "dirvieng": "226.3"
     },
     {
       "hloc": "20261203T07",
-      "temp": "12.5",
-      "hr": "54.1",
-      "velvien": "14.2",
+      "temp": "13.0",
+      "hr": "67.0",
+      "velvien": "13.1",
       "desciel": "Poco nuboso",
       "probprec": "0.0",
-      "raf": "13.7",
-      "dirvieng": "226.0"
+      "raf": "13.0",
+      "dirvieng": "226.6"
     },
     {
       "hloc": "20261203T08",
-      "temp": "14.2",
-      "hr": "54.9",
-      "velvien": "12.4",
-      "desciel": "Poco nuboso",
+      "temp": "14.9",
+      "hr": "65.0",
+      "velvien": "11.8",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "12.3",
-      "dirvieng": "227.7"
+      "raf": "13.3",
+      "dirvieng": "226.3"
     },
     {
       "hloc": "20261203T09",
-      "temp": "19.4",
-      "hr": "44.6",
-      "velvien": "5.5",
-      "desciel": "Poco nuboso",
+      "temp": "19.7",
+      "hr": "50.9",
+      "velvien": "5.6",
+      "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "5.4",
-      "dirvieng": "229.9"
+      "dirvieng": "221.1"
     },
     {
       "hloc": "20261203T10",
-      "temp": "21.6",
-      "hr": "37.5",
-      "velvien": "1.5",
-      "desciel": "Poco nuboso",
+      "temp": "22.1",
+      "hr": "41.7",
+      "velvien": "0.6",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "2.6",
-      "dirvieng": "33.7"
+      "raf": "3.3",
+      "dirvieng": "68.7"
     },
     {
       "hloc": "20261203T11",
-      "temp": "22.7",
-      "hr": "37.9",
-      "velvien": "4.6",
+      "temp": "23.1",
+      "hr": "40.3",
+      "velvien": "4.2",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "45.7"
+      "raf": "5.4",
+      "dirvieng": "49.7"
     },
     {
       "hloc": "20261203T12",
       "temp": "23.3",
-      "hr": "38.7",
-      "velvien": "6.5",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.3",
-      "dirvieng": "46.7"
-    },
-    {
-      "hloc": "20261203T13",
-      "temp": "23.0",
-      "hr": "42.5",
-      "velvien": "8.9",
+      "hr": "42.4",
+      "velvien": "7.2",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "5.8",
-      "dirvieng": "40.7"
+      "dirvieng": "47.3"
     },
     {
-      "hloc": "20261203T14",
-      "temp": "22.5",
-      "hr": "47.0",
-      "velvien": "9.1",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "42.4"
-    },
-    {
-      "hloc": "20261203T15",
-      "temp": "21.9",
-      "hr": "51.6",
+      "hloc": "20261203T13",
+      "temp": "23.1",
+      "hr": "46.2",
       "velvien": "8.6",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "42.4"
+      "raf": "5.4",
+      "dirvieng": "45.6"
     },
     {
-      "hloc": "20261203T16",
-      "temp": "20.7",
-      "hr": "58.3",
-      "velvien": "7.1",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "2.6",
-      "dirvieng": "46.3"
-    },
-    {
-      "hloc": "20261203T17",
-      "temp": "19.0",
-      "hr": "71.9",
-      "velvien": "3.3",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "56.7"
-    },
-    {
-      "hloc": "20261203T18",
-      "temp": "15.8",
-      "hr": "81.5",
-      "velvien": "4.8",
+      "hloc": "20261203T14",
+      "temp": "22.8",
+      "hr": "49.7",
+      "velvien": "9.1",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "4.3",
-      "dirvieng": "217.8"
+      "dirvieng": "43.7"
+    },
+    {
+      "hloc": "20261203T15",
+      "temp": "22.1",
+      "hr": "54.9",
+      "velvien": "9.0",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "3.7",
+      "dirvieng": "42.6"
+    },
+    {
+      "hloc": "20261203T16",
+      "temp": "21.0",
+      "hr": "61.9",
+      "velvien": "7.4",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "45.7"
+    },
+    {
+      "hloc": "20261203T17",
+      "temp": "19.2",
+      "hr": "75.7",
+      "velvien": "4.2",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "4.4",
+      "dirvieng": "59.5"
+    },
+    {
+      "hloc": "20261203T18",
+      "temp": "16.0",
+      "hr": "87.9",
+      "velvien": "4.5",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "4.4",
+      "dirvieng": "210.0"
     },
     {
       "hloc": "20261203T19",
-      "temp": "15.4",
-      "hr": "77.7",
-      "velvien": "7.6",
+      "temp": "15.6",
+      "hr": "85.2",
+      "velvien": "7.5",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "223.1"
+      "raf": "6.2",
+      "dirvieng": "221.8"
     },
     {
       "hloc": "20261203T20",
-      "temp": "15.2",
-      "hr": "72.4",
-      "velvien": "8.8",
+      "temp": "15.6",
+      "hr": "79.8",
+      "velvien": "8.4",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "6.9",
-      "dirvieng": "220.6"
+      "raf": "6.8",
+      "dirvieng": "222.9"
     },
     {
       "hloc": "20261203T21",
-      "temp": "15.1",
-      "hr": "67.8",
-      "velvien": "9.3",
+      "temp": "15.4",
+      "hr": "74.8",
+      "velvien": "9.0",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "7.2",
-      "dirvieng": "223.0"
+      "dirvieng": "223.1"
     },
     {
       "hloc": "20261203T22",
-      "temp": "14.8",
-      "hr": "65.0",
-      "velvien": "9.5",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "7.6",
-      "dirvieng": "227.2"
-    },
-    {
-      "hloc": "20261203T23",
-      "temp": "14.6",
-      "hr": "63.6",
-      "velvien": "10.3",
+      "temp": "15.2",
+      "hr": "70.7",
+      "velvien": "9.8",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "7.9",
-      "dirvieng": "225.5"
+      "dirvieng": "224.5"
+    },
+    {
+      "hloc": "20261203T23",
+      "temp": "15.0",
+      "hr": "67.5",
+      "velvien": "10.1",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "7.9",
+      "dirvieng": "223.9"
     },
     {
       "hloc": "20261204T00",
-      "temp": "14.4",
-      "hr": "62.7",
-      "velvien": "10.3",
+      "temp": "14.7",
+      "hr": "66.1",
+      "velvien": "9.8",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "7.6",
@@ -794,373 +554,613 @@
     },
     {
       "hloc": "20261204T01",
-      "temp": "14.2",
-      "hr": "62.2",
-      "velvien": "9.9",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "7.6",
-      "dirvieng": "229.7"
-    },
-    {
-      "hloc": "20261204T02",
-      "temp": "13.9",
-      "hr": "62.3",
-      "velvien": "10.2",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "7.6",
-      "dirvieng": "226.1"
-    },
-    {
-      "hloc": "20261204T03",
-      "temp": "13.6",
-      "hr": "62.3",
-      "velvien": "9.8",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "6.9",
-      "dirvieng": "229.1"
-    },
-    {
-      "hloc": "20261204T04",
-      "temp": "13.4",
-      "hr": "62.7",
-      "velvien": "9.9",
+      "temp": "14.4",
+      "hr": "65.3",
+      "velvien": "9.6",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "7.3",
-      "dirvieng": "228.6"
+      "dirvieng": "228.7"
     },
     {
-      "hloc": "20261204T05",
-      "temp": "13.3",
-      "hr": "63.1",
+      "hloc": "20261204T02",
+      "temp": "14.1",
+      "hr": "65.0",
       "velvien": "9.3",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "6.9",
-      "dirvieng": "231.8"
+      "dirvieng": "229.6"
     },
     {
-      "hloc": "20261204T06",
-      "temp": "13.1",
-      "hr": "63.6",
+      "hloc": "20261204T03",
+      "temp": "13.8",
+      "hr": "64.7",
+      "velvien": "9.1",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "6.9",
+      "dirvieng": "229.5"
+    },
+    {
+      "hloc": "20261204T04",
+      "temp": "13.5",
+      "hr": "64.5",
+      "velvien": "9.1",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "6.9",
+      "dirvieng": "229.7"
+    },
+    {
+      "hloc": "20261204T05",
+      "temp": "13.4",
+      "hr": "64.2",
       "velvien": "9.3",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "7.2",
-      "dirvieng": "225.3"
+      "dirvieng": "227.2"
+    },
+    {
+      "hloc": "20261204T06",
+      "temp": "13.2",
+      "hr": "63.6",
+      "velvien": "9.1",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "6.8",
+      "dirvieng": "226.2"
     },
     {
       "hloc": "20261204T07",
-      "temp": "13.0",
-      "hr": "63.7",
-      "velvien": "9.4",
+      "temp": "13.1",
+      "hr": "63.6",
+      "velvien": "9.8",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "7.2",
-      "dirvieng": "224.9"
+      "raf": "7.6",
+      "dirvieng": "225.3"
     },
     {
       "hloc": "20261204T08",
-      "temp": "15.0",
-      "hr": "63.4",
-      "velvien": "7.7",
+      "temp": "15.2",
+      "hr": "62.7",
+      "velvien": "7.9",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "6.1",
-      "dirvieng": "224.7"
+      "raf": "6.5",
+      "dirvieng": "225.8"
     },
     {
       "hloc": "20261204T09",
       "temp": "19.1",
-      "hr": "49.3",
-      "velvien": "0.7",
+      "hr": "50.0",
+      "velvien": "1.7",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "1.1",
-      "dirvieng": "111.0"
+      "raf": "2.5",
+      "dirvieng": "80.1"
     },
     {
       "hloc": "20261204T10",
-      "temp": "20.6",
-      "hr": "45.9",
-      "velvien": "5.1",
+      "temp": "20.3",
+      "hr": "48.6",
+      "velvien": "5.9",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "2.2",
-      "dirvieng": "55.5"
+      "raf": "2.9",
+      "dirvieng": "63.0"
     },
     {
       "hloc": "20261204T11",
-      "temp": "21.4",
-      "hr": "46.9",
-      "velvien": "8.0",
+      "temp": "21.2",
+      "hr": "48.2",
+      "velvien": "7.8",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "3.6",
-      "dirvieng": "51.7"
+      "dirvieng": "57.7"
     },
     {
       "hloc": "20261204T12",
-      "temp": "21.7",
-      "hr": "49.7",
-      "velvien": "9.6",
+      "temp": "21.9",
+      "hr": "48.6",
+      "velvien": "9.1",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "4.4",
+      "dirvieng": "53.7"
+    },
+    {
+      "hloc": "20261204T13",
+      "temp": "22.2",
+      "hr": "50.7",
+      "velvien": "10.2",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "5.1",
+      "dirvieng": "52.4"
+    },
+    {
+      "hloc": "20261204T14",
+      "temp": "21.9",
+      "hr": "55.2",
+      "velvien": "10.7",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "5.1",
+      "dirvieng": "53.6"
+    },
+    {
+      "hloc": "20261204T15",
+      "temp": "21.2",
+      "hr": "61.6",
+      "velvien": "10.6",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "4.7",
+      "dirvieng": "52.4"
+    },
+    {
+      "hloc": "20261204T16",
+      "temp": "19.9",
+      "hr": "70.5",
+      "velvien": "9.3",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "4.3",
+      "dirvieng": "53.2"
+    },
+    {
+      "hloc": "20261204T17",
+      "temp": "18.0",
+      "hr": "82.3",
+      "velvien": "6.8",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "6.9",
+      "dirvieng": "60.0"
+    },
+    {
+      "hloc": "20261204T18",
+      "temp": "15.4",
+      "hr": "95.3",
+      "velvien": "3.0",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "93.0"
+    },
+    {
+      "hloc": "20261204T19",
+      "temp": "15.4",
+      "hr": "92.9",
+      "velvien": "2.4",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "2.6",
+      "dirvieng": "162.3"
+    },
+    {
+      "hloc": "20261204T20",
+      "temp": "15.6",
+      "hr": "88.7",
+      "velvien": "2.1",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "1.5",
+      "dirvieng": "207.5"
+    },
+    {
+      "hloc": "20261204T21",
+      "temp": "15.0",
+      "hr": "88.2",
+      "velvien": "3.3",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "2.2",
+      "dirvieng": "209.8"
+    },
+    {
+      "hloc": "20261204T22",
+      "temp": "14.1",
+      "hr": "89.7",
+      "velvien": "5.7",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "4.3",
+      "dirvieng": "216.3"
+    },
+    {
+      "hloc": "20261204T23",
+      "temp": "13.7",
+      "hr": "87.9",
+      "velvien": "7.0",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "5.4",
+      "dirvieng": "223.8"
+    },
+    {
+      "hloc": "20261205T00",
+      "temp": "13.6",
+      "hr": "84.6",
+      "velvien": "7.7",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "5.8",
+      "dirvieng": "225.0"
+    },
+    {
+      "hloc": "20261205T01",
+      "temp": "13.5",
+      "hr": "81.4",
+      "velvien": "8.1",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "6.1",
+      "dirvieng": "226.8"
+    },
+    {
+      "hloc": "20261205T02",
+      "temp": "13.3",
+      "hr": "78.5",
+      "velvien": "8.2",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "6.1",
+      "dirvieng": "226.1"
+    },
+    {
+      "hloc": "20261205T03",
+      "temp": "13.2",
+      "hr": "76.2",
+      "velvien": "8.5",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "6.1",
+      "dirvieng": "228.5"
+    },
+    {
+      "hloc": "20261205T04",
+      "temp": "13.0",
+      "hr": "74.1",
+      "velvien": "8.7",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "6.1",
+      "dirvieng": "225.1"
+    },
+    {
+      "hloc": "20261205T05",
+      "temp": "12.8",
+      "hr": "72.0",
+      "velvien": "9.1",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "6.5",
+      "dirvieng": "224.2"
+    },
+    {
+      "hloc": "20261205T06",
+      "temp": "12.7",
+      "hr": "69.7",
+      "velvien": "9.3",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "6.5",
+      "dirvieng": "225.7"
+    },
+    {
+      "hloc": "20261205T07",
+      "temp": "12.7",
+      "hr": "67.1",
+      "velvien": "10.0",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "6.8",
+      "dirvieng": "222.7"
+    },
+    {
+      "hloc": "20261205T08",
+      "temp": "14.8",
+      "hr": "64.2",
+      "velvien": "8.0",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "5.4",
+      "dirvieng": "228.4"
+    },
+    {
+      "hloc": "20261205T09",
+      "temp": "18.7",
+      "hr": "52.3",
+      "velvien": "1.8",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "2.2",
+      "dirvieng": "186.1"
+    },
+    {
+      "hloc": "20261205T10",
+      "temp": "20.7",
+      "hr": "49.4",
+      "velvien": "3.2",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "3.3",
+      "dirvieng": "71.9"
+    },
+    {
+      "hloc": "20261205T11",
+      "temp": "22.0",
+      "hr": "48.1",
+      "velvien": "5.4",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "4.7",
+      "dirvieng": "56.1"
+    },
+    {
+      "hloc": "20261205T12",
+      "temp": "22.8",
+      "hr": "48.6",
+      "velvien": "7.3",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "5.5",
+      "dirvieng": "56.5"
+    },
+    {
+      "hloc": "20261205T13",
+      "temp": "22.8",
+      "hr": "52.6",
+      "velvien": "8.9",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "4.3",
       "dirvieng": "52.5"
     },
     {
-      "hloc": "20261204T13",
-      "temp": "21.9",
-      "hr": "52.5",
-      "velvien": "10.4",
+      "hloc": "20261205T14",
+      "temp": "22.4",
+      "hr": "57.4",
+      "velvien": "8.9",
       "desciel": "Despejado",
       "probprec": "0.0",
       "raf": "4.7",
-      "dirvieng": "51.1"
+      "dirvieng": "51.7"
     },
     {
-      "hloc": "20261204T14",
-      "temp": "21.6",
-      "hr": "56.5",
-      "velvien": "10.7",
+      "hloc": "20261205T15",
+      "temp": "21.8",
+      "hr": "62.7",
+      "velvien": "8.8",
       "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.1",
-      "dirvieng": "53.3"
-    },
-    {
-      "hloc": "20261204T15",
-      "temp": "20.8",
-      "hr": "62.9",
-      "velvien": "10.4",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "5.1",
-      "dirvieng": "52.5"
-    },
-    {
-      "hloc": "20261204T16",
-      "temp": "19.7",
-      "hr": "69.9",
-      "velvien": "8.4",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "50.4"
-    },
-    {
-      "hloc": "20261204T17",
-      "temp": "18.1",
-      "hr": "80.7",
-      "velvien": "6.4",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "6.2",
-      "dirvieng": "64.3"
-    },
-    {
-      "hloc": "20261204T18",
-      "temp": "15.1",
-      "hr": "95.0",
-      "velvien": "1.1",
-      "desciel": "Despejado",
-      "probprec": "0.0",
-      "raf": "1.2",
-      "dirvieng": "69.3"
-    },
-    {
-      "hloc": "20261204T19",
-      "temp": "15.0",
-      "hr": "94.5",
-      "velvien": "3.6",
-      "desciel": "Poco nuboso",
-      "probprec": "0.0",
-      "raf": "3.7",
-      "dirvieng": "214.4"
-    },
-    {
-      "hloc": "20261204T20",
-      "temp": "15.3",
-      "hr": "89.1",
-      "velvien": "4.3",
-      "desciel": "Poco nuboso",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "207.5"
-    },
-    {
-      "hloc": "20261204T21",
-      "temp": "14.6",
-      "hr": "89.4",
-      "velvien": "5.7",
-      "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "4.4",
-      "dirvieng": "209.7"
+      "dirvieng": "53.0"
     },
     {
-      "hloc": "20261204T22",
-      "temp": "14.1",
-      "hr": "88.1",
-      "velvien": "6.5",
+      "hloc": "20261205T16",
+      "temp": "20.7",
+      "hr": "70.4",
+      "velvien": "7.6",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "5.1",
-      "dirvieng": "217.1"
+      "raf": "3.6",
+      "dirvieng": "55.7"
     },
     {
-      "hloc": "20261204T23",
-      "temp": "13.9",
-      "hr": "85.2",
-      "velvien": "6.8",
+      "hloc": "20261205T17",
+      "temp": "18.8",
+      "hr": "82.7",
+      "velvien": "5.8",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "5.5",
-      "dirvieng": "224.7"
+      "raf": "6.1",
+      "dirvieng": "58.2"
     },
     {
-      "hloc": "20261205T00",
-      "temp": "13.7",
-      "hr": "82.6",
-      "velvien": "7.1",
+      "hloc": "20261205T18",
+      "temp": "16.4",
+      "hr": "93.4",
+      "velvien": "1.6",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "1.4",
+      "dirvieng": "121.2"
+    },
+    {
+      "hloc": "20261205T19",
+      "temp": "16.0",
+      "hr": "90.6",
+      "velvien": "3.6",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "2.5",
+      "dirvieng": "231.3"
+    },
+    {
+      "hloc": "20261205T20",
+      "temp": "15.9",
+      "hr": "85.1",
+      "velvien": "6.0",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "4.0",
+      "dirvieng": "217.3"
+    },
+    {
+      "hloc": "20261205T21",
+      "temp": "15.2",
+      "hr": "80.5",
+      "velvien": "8.7",
       "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "5.4",
-      "dirvieng": "223.1"
+      "dirvieng": "218.3"
     },
     {
-      "hloc": "20261205T01",
-      "temp": "13.6",
-      "hr": "80.2",
-      "velvien": "7.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "5.8",
-      "dirvieng": "230.5"
-    },
-    {
-      "hloc": "20261205T02",
-      "temp": "13.5",
-      "hr": "78.1",
-      "velvien": "7.6",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "5.8",
-      "dirvieng": "224.0"
-    },
-    {
-      "hloc": "20261205T03",
-      "temp": "13.3",
-      "hr": "76.2",
-      "velvien": "7.8",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "5.8",
-      "dirvieng": "223.9"
-    },
-    {
-      "hloc": "20261205T04",
-      "temp": "13.1",
-      "hr": "74.9",
-      "velvien": "8.5",
-      "desciel": "Cielo nublado",
+      "hloc": "20261205T22",
+      "temp": "15.0",
+      "hr": "73.7",
+      "velvien": "10.1",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "6.2",
-      "dirvieng": "223.4"
+      "dirvieng": "223.5"
     },
     {
-      "hloc": "20261205T05",
-      "temp": "12.9",
-      "hr": "73.0",
-      "velvien": "9.1",
-      "desciel": "Cielo nublado",
+      "hloc": "20261205T23",
+      "temp": "14.8",
+      "hr": "68.8",
+      "velvien": "10.7",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "6.5",
-      "dirvieng": "226.1"
+      "dirvieng": "226.7"
     },
     {
-      "hloc": "20261205T06",
-      "temp": "12.9",
-      "hr": "70.3",
-      "velvien": "9.3",
-      "desciel": "Cielo nublado",
+      "hloc": "20261206T00",
+      "temp": "14.6",
+      "hr": "65.1",
+      "velvien": "11.4",
+      "desciel": "Poco nuboso",
       "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "224.4"
+      "raf": "7.9",
+      "dirvieng": "226.0"
     },
     {
-      "hloc": "20261205T07",
-      "temp": "12.8",
-      "hr": "68.5",
-      "velvien": "9.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "228.7"
-    },
-    {
-      "hloc": "20261205T08",
-      "temp": "14.5",
-      "hr": "66.5",
-      "velvien": "8.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "225.8"
-    },
-    {
-      "hloc": "20261205T09",
-      "temp": "18.3",
-      "hr": "55.7",
-      "velvien": "0.9",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "1.1",
-      "dirvieng": "235.0"
-    },
-    {
-      "hloc": "20261205T10",
-      "temp": "20.5",
-      "hr": "51.2",
-      "velvien": "3.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.5",
-      "dirvieng": "57.6"
-    },
-    {
-      "hloc": "20261205T11",
-      "temp": "21.6",
-      "hr": "50.1",
-      "velvien": "5.8",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "58.4"
-    },
-    {
-      "hloc": "20261205T12",
-      "temp": "22.4",
-      "hr": "50.7",
-      "velvien": "7.8",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "5.2",
-      "dirvieng": "52.6"
-    },
-    {
-      "hloc": "20261205T13",
-      "temp": "22.5",
-      "hr": "54.3",
-      "velvien": "9.4",
+      "hloc": "20261206T01",
+      "temp": "14.4",
+      "hr": "63.2",
+      "velvien": "11.4",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "5.5",
-      "dirvieng": "47.0"
+      "raf": "7.9",
+      "dirvieng": "229.0"
+    },
+    {
+      "hloc": "20261206T02",
+      "temp": "14.3",
+      "hr": "61.5",
+      "velvien": "12.2",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "9.4",
+      "dirvieng": "225.9"
+    },
+    {
+      "hloc": "20261206T03",
+      "temp": "14.3",
+      "hr": "60.3",
+      "velvien": "12.3",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "9.0",
+      "dirvieng": "228.6"
+    },
+    {
+      "hloc": "20261206T04",
+      "temp": "14.1",
+      "hr": "59.4",
+      "velvien": "12.6",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "9.4",
+      "dirvieng": "227.9"
+    },
+    {
+      "hloc": "20261206T05",
+      "temp": "14.0",
+      "hr": "58.9",
+      "velvien": "12.7",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "9.4",
+      "dirvieng": "226.2"
+    },
+    {
+      "hloc": "20261206T06",
+      "temp": "13.9",
+      "hr": "58.9",
+      "velvien": "12.6",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "9.4",
+      "dirvieng": "227.9"
+    },
+    {
+      "hloc": "20261206T07",
+      "temp": "13.8",
+      "hr": "59.0",
+      "velvien": "12.9",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "9.7",
+      "dirvieng": "228.1"
+    },
+    {
+      "hloc": "20261206T08",
+      "temp": "15.5",
+      "hr": "60.0",
+      "velvien": "11.8",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "12.3",
+      "dirvieng": "226.8"
+    },
+    {
+      "hloc": "20261206T09",
+      "temp": "20.5",
+      "hr": "47.9",
+      "velvien": "5.8",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "5.8",
+      "dirvieng": "232.2"
+    },
+    {
+      "hloc": "20261206T10",
+      "temp": "23.2",
+      "hr": "39.4",
+      "velvien": "0.5",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "3.6",
+      "dirvieng": "279.9"
+    },
+    {
+      "hloc": "20261206T11",
+      "temp": "24.5",
+      "hr": "37.3",
+      "velvien": "3.3",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "4.3",
+      "dirvieng": "45.0"
+    },
+    {
+      "hloc": "20261206T12",
+      "temp": "25.0",
+      "hr": "37.3",
+      "velvien": "6.3",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "6.5",
+      "dirvieng": "44.7"
+    },
+    {
+      "hloc": "20261206T13",
+      "temp": "24.9",
+      "hr": "39.6",
+      "velvien": "8.2",
+      "desciel": "Despejado",
+      "probprec": "0.0",
+      "raf": "6.5",
+      "dirvieng": "45.2"
     }
   ]
 }
