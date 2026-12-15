@@ -1,1166 +1,1166 @@
 {
   "municipio": "Huauchinango",
-  "actualizado": "2026-12-14T15:33:33+00:00",
+  "actualizado": "2026-12-15T12:36:47+00:00",
   "datos": [
     {
-      "hloc": "20261213T18",
-      "temp": "17.8",
-      "hr": "75.0",
-      "velvien": "7.9",
+      "hloc": "20261214T18",
+      "temp": "11.3",
+      "hr": "92.8",
+      "velvien": "4.3",
       "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "4.3",
-      "dirvieng": "205.7"
-    },
-    {
-      "hloc": "20261213T19",
-      "temp": "17.2",
-      "hr": "71.3",
-      "velvien": "10.4",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "7.2",
-      "dirvieng": "217.3"
-    },
-    {
-      "hloc": "20261213T20",
-      "temp": "16.8",
-      "hr": "68.2",
-      "velvien": "11.1",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "8.3",
-      "dirvieng": "224.8"
-    },
-    {
-      "hloc": "20261213T21",
-      "temp": "16.3",
-      "hr": "67.1",
-      "velvien": "12.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "12.7",
-      "dirvieng": "225.6"
-    },
-    {
-      "hloc": "20261213T22",
-      "temp": "16.2",
-      "hr": "66.7",
-      "velvien": "12.8",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "15.1",
-      "dirvieng": "224.3"
-    },
-    {
-      "hloc": "20261213T23",
-      "temp": "16.0",
-      "hr": "66.8",
-      "velvien": "13.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "14.4",
-      "dirvieng": "227.0"
-    },
-    {
-      "hloc": "20261214T00",
-      "temp": "15.9",
-      "hr": "67.1",
-      "velvien": "13.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "15.9",
-      "dirvieng": "229.2"
-    },
-    {
-      "hloc": "20261214T01",
-      "temp": "15.8",
-      "hr": "67.5",
-      "velvien": "13.7",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "16.6",
-      "dirvieng": "226.1"
-    },
-    {
-      "hloc": "20261214T02",
-      "temp": "15.7",
-      "hr": "68.0",
-      "velvien": "14.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "18.8",
-      "dirvieng": "224.1"
-    },
-    {
-      "hloc": "20261214T03",
-      "temp": "15.4",
-      "hr": "68.7",
-      "velvien": "14.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "19.5",
-      "dirvieng": "226.1"
-    },
-    {
-      "hloc": "20261214T04",
-      "temp": "15.1",
-      "hr": "69.3",
-      "velvien": "14.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "19.8",
-      "dirvieng": "226.6"
-    },
-    {
-      "hloc": "20261214T05",
-      "temp": "15.1",
-      "hr": "68.7",
-      "velvien": "13.8",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "18.0",
-      "dirvieng": "227.0"
-    },
-    {
-      "hloc": "20261214T06",
-      "temp": "15.1",
-      "hr": "68.3",
-      "velvien": "12.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "14.5",
-      "dirvieng": "228.0"
-    },
-    {
-      "hloc": "20261214T07",
-      "temp": "14.9",
-      "hr": "68.4",
-      "velvien": "7.4",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "230.6"
-    },
-    {
-      "hloc": "20261214T08",
-      "temp": "15.7",
-      "hr": "70.4",
-      "velvien": "2.2",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "6.2",
-      "dirvieng": "159.8"
-    },
-    {
-      "hloc": "20261214T09",
-      "temp": "16.6",
-      "hr": "70.6",
-      "velvien": "6.1",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "5.4",
-      "dirvieng": "75.1"
-    },
-    {
-      "hloc": "20261214T10",
-      "temp": "17.5",
-      "hr": "70.8",
-      "velvien": "7.2",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "6.2",
-      "dirvieng": "83.8"
-    },
-    {
-      "hloc": "20261214T11",
-      "temp": "17.6",
-      "hr": "74.0",
-      "velvien": "10.0",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "8.7",
-      "dirvieng": "68.3"
-    },
-    {
-      "hloc": "20261214T12",
-      "temp": "16.6",
-      "hr": "85.1",
-      "velvien": "11.4",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "11.9",
-      "dirvieng": "62.3"
-    },
-    {
-      "hloc": "20261214T13",
-      "temp": "14.9",
-      "hr": "90.5",
-      "velvien": "8.9",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "9.4",
-      "dirvieng": "65.4"
-    },
-    {
-      "hloc": "20261214T14",
-      "temp": "13.8",
-      "hr": "92.1",
-      "velvien": "7.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "8.3",
-      "dirvieng": "73.4"
-    },
-    {
-      "hloc": "20261214T15",
-      "temp": "13.2",
-      "hr": "91.5",
-      "velvien": "5.9",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "8.3",
-      "dirvieng": "70.9"
-    },
-    {
-      "hloc": "20261214T16",
-      "temp": "12.8",
-      "hr": "89.9",
-      "velvien": "5.4",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
       "raf": "6.5",
-      "dirvieng": "79.8"
-    },
-    {
-      "hloc": "20261214T17",
-      "temp": "12.0",
-      "hr": "91.7",
-      "velvien": "5.2",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "78.4"
-    },
-    {
-      "hloc": "20261214T18",
-      "temp": "11.2",
-      "hr": "93.8",
-      "velvien": "4.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "5.4",
-      "dirvieng": "98.9"
+      "dirvieng": "106.9"
     },
     {
       "hloc": "20261214T19",
-      "temp": "11.2",
-      "hr": "92.2",
-      "velvien": "3.2",
+      "temp": "11.4",
+      "hr": "90.7",
+      "velvien": "3.3",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "96.1"
+      "raf": "5.8",
+      "dirvieng": "92.6"
     },
     {
       "hloc": "20261214T20",
-      "temp": "10.8",
-      "hr": "91.9",
-      "velvien": "2.5",
+      "temp": "11.0",
+      "hr": "91.6",
+      "velvien": "2.8",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "83.8"
+      "raf": "3.7",
+      "dirvieng": "81.1"
     },
     {
       "hloc": "20261214T21",
-      "temp": "10.4",
-      "hr": "92.5",
-      "velvien": "2.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "88.4"
-    },
-    {
-      "hloc": "20261214T22",
-      "temp": "10.0",
-      "hr": "92.5",
-      "velvien": "1.6",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.2",
-      "dirvieng": "98.9"
-    },
-    {
-      "hloc": "20261214T23",
-      "temp": "9.9",
-      "hr": "93.2",
-      "velvien": "1.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.2",
-      "dirvieng": "111.5"
-    },
-    {
-      "hloc": "20261215T00",
-      "temp": "9.7",
-      "hr": "93.6",
-      "velvien": "1.9",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "75.6"
-    },
-    {
-      "hloc": "20261215T01",
-      "temp": "9.3",
-      "hr": "93.9",
-      "velvien": "2.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "67.6"
-    },
-    {
-      "hloc": "20261215T02",
-      "temp": "9.0",
-      "hr": "94.7",
-      "velvien": "2.0",
+      "temp": "10.7",
+      "hr": "92.9",
+      "velvien": "2.6",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "2.9",
-      "dirvieng": "76.1"
+      "dirvieng": "83.1"
     },
     {
-      "hloc": "20261215T03",
-      "temp": "8.9",
-      "hr": "95.9",
+      "hloc": "20261214T22",
+      "temp": "10.6",
+      "hr": "92.8",
+      "velvien": "2.7",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "99.2"
+    },
+    {
+      "hloc": "20261214T23",
+      "temp": "10.7",
+      "hr": "92.7",
       "velvien": "3.0",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "3.3",
-      "dirvieng": "76.8"
+      "raf": "4.3",
+      "dirvieng": "85.7"
     },
     {
-      "hloc": "20261215T04",
-      "temp": "8.6",
-      "hr": "96.1",
-      "velvien": "2.9",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.3",
-      "dirvieng": "65.0"
-    },
-    {
-      "hloc": "20261215T05",
-      "temp": "8.5",
-      "hr": "96.6",
-      "velvien": "3.2",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.2",
-      "dirvieng": "86.3"
-    },
-    {
-      "hloc": "20261215T06",
-      "temp": "8.5",
-      "hr": "96.7",
-      "velvien": "3.7",
+      "hloc": "20261215T00",
+      "temp": "10.3",
+      "hr": "93.5",
+      "velvien": "3.4",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "4.3",
-      "dirvieng": "60.3"
+      "dirvieng": "58.2"
     },
     {
-      "hloc": "20261215T07",
-      "temp": "8.3",
-      "hr": "97.1",
-      "velvien": "3.6",
+      "hloc": "20261215T01",
+      "temp": "9.8",
+      "hr": "95.3",
+      "velvien": "3.3",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "3.4",
-      "dirvieng": "72.8"
+      "raf": "3.3",
+      "dirvieng": "73.2"
     },
     {
-      "hloc": "20261215T08",
-      "temp": "8.6",
+      "hloc": "20261215T02",
+      "temp": "9.7",
+      "hr": "96.2",
+      "velvien": "3.8",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.6",
+      "dirvieng": "69.7"
+    },
+    {
+      "hloc": "20261215T03",
+      "temp": "9.3",
       "hr": "96.8",
       "velvien": "3.8",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "4.0",
-      "dirvieng": "78.4"
+      "dirvieng": "68.6"
     },
     {
-      "hloc": "20261215T09",
-      "temp": "9.0",
-      "hr": "96.0",
-      "velvien": "5.6",
+      "hloc": "20261215T04",
+      "temp": "9.2",
+      "hr": "97.1",
+      "velvien": "4.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.7",
+      "dirvieng": "71.8"
+    },
+    {
+      "hloc": "20261215T05",
+      "temp": "9.1",
+      "hr": "97.2",
+      "velvien": "4.4",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.8",
+      "dirvieng": "77.1"
+    },
+    {
+      "hloc": "20261215T06",
+      "temp": "8.9",
+      "hr": "97.4",
+      "velvien": "5.2",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "6.1",
-      "dirvieng": "81.2"
+      "dirvieng": "77.8"
     },
     {
-      "hloc": "20261215T10",
-      "temp": "9.2",
-      "hr": "94.9",
-      "velvien": "6.1",
+      "hloc": "20261215T07",
+      "temp": "8.8",
+      "hr": "98.0",
+      "velvien": "5.7",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "6.2",
-      "dirvieng": "60.6"
+      "raf": "6.9",
+      "dirvieng": "75.9"
     },
     {
-      "hloc": "20261215T11",
-      "temp": "9.2",
-      "hr": "94.8",
-      "velvien": "6.2",
+      "hloc": "20261215T08",
+      "temp": "8.7",
+      "hr": "98.2",
+      "velvien": "5.7",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "6.5",
-      "dirvieng": "66.9"
+      "dirvieng": "65.2"
+    },
+    {
+      "hloc": "20261215T09",
+      "temp": "8.6",
+      "hr": "97.9",
+      "velvien": "6.4",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "7.6",
+      "dirvieng": "72.4"
+    },
+    {
+      "hloc": "20261215T10",
+      "temp": "8.7",
+      "hr": "97.2",
+      "velvien": "6.8",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "7.9",
+      "dirvieng": "70.1"
+    },
+    {
+      "hloc": "20261215T11",
+      "temp": "8.5",
+      "hr": "96.6",
+      "velvien": "7.2",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "7.9",
+      "dirvieng": "68.2"
     },
     {
       "hloc": "20261215T12",
-      "temp": "9.2",
-      "hr": "94.6",
+      "temp": "8.4",
+      "hr": "95.7",
       "velvien": "6.8",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "7.6",
-      "dirvieng": "60.6"
+      "dirvieng": "73.3"
     },
     {
       "hloc": "20261215T13",
-      "temp": "9.0",
-      "hr": "94.4",
-      "velvien": "6.5",
+      "temp": "8.3",
+      "hr": "94.9",
+      "velvien": "7.3",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "62.5"
+      "raf": "8.3",
+      "dirvieng": "67.9"
     },
     {
       "hloc": "20261215T14",
-      "temp": "8.8",
-      "hr": "94.0",
-      "velvien": "6.5",
+      "temp": "8.0",
+      "hr": "93.9",
+      "velvien": "6.8",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "6.9",
-      "dirvieng": "62.7"
+      "dirvieng": "66.0"
     },
     {
       "hloc": "20261215T15",
-      "temp": "8.6",
-      "hr": "94.0",
-      "velvien": "6.1",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "65.5"
-    },
-    {
-      "hloc": "20261215T16",
-      "temp": "8.4",
-      "hr": "94.7",
-      "velvien": "5.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "5.4",
-      "dirvieng": "76.1"
-    },
-    {
-      "hloc": "20261215T17",
-      "temp": "8.3",
-      "hr": "95.8",
-      "velvien": "4.5",
+      "temp": "7.8",
+      "hr": "94.1",
+      "velvien": "6.2",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "6.1",
-      "dirvieng": "100.7"
+      "dirvieng": "74.2"
     },
     {
-      "hloc": "20261215T18",
-      "temp": "8.0",
-      "hr": "97.0",
-      "velvien": "3.8",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "4.8",
-      "dirvieng": "99.9"
-    },
-    {
-      "hloc": "20261215T19",
-      "temp": "8.1",
-      "hr": "96.5",
-      "velvien": "3.7",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "114.0"
-    },
-    {
-      "hloc": "20261215T20",
-      "temp": "8.3",
-      "hr": "95.9",
-      "velvien": "3.7",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "91.6"
-    },
-    {
-      "hloc": "20261215T21",
-      "temp": "8.2",
-      "hr": "96.3",
-      "velvien": "3.4",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.3",
-      "dirvieng": "98.8"
-    },
-    {
-      "hloc": "20261215T22",
-      "temp": "8.2",
-      "hr": "96.2",
-      "velvien": "3.4",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "107.8"
-    },
-    {
-      "hloc": "20261215T23",
-      "temp": "8.3",
-      "hr": "95.9",
-      "velvien": "3.4",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "109.7"
-    },
-    {
-      "hloc": "20261216T00",
-      "temp": "8.3",
-      "hr": "96.3",
-      "velvien": "3.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "112.6"
-    },
-    {
-      "hloc": "20261216T01",
-      "temp": "8.3",
-      "hr": "96.7",
-      "velvien": "3.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "121.0"
-    },
-    {
-      "hloc": "20261216T02",
-      "temp": "8.3",
-      "hr": "96.9",
-      "velvien": "3.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "129.7"
-    },
-    {
-      "hloc": "20261216T03",
-      "temp": "8.4",
-      "hr": "96.4",
-      "velvien": "3.2",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.2",
-      "dirvieng": "124.1"
-    },
-    {
-      "hloc": "20261216T04",
-      "temp": "8.3",
-      "hr": "96.7",
-      "velvien": "3.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.2",
-      "dirvieng": "129.6"
-    },
-    {
-      "hloc": "20261216T05",
-      "temp": "8.4",
-      "hr": "96.6",
-      "velvien": "2.8",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.2",
-      "dirvieng": "113.1"
-    },
-    {
-      "hloc": "20261216T06",
-      "temp": "8.6",
-      "hr": "96.4",
-      "velvien": "2.6",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "122.7"
-    },
-    {
-      "hloc": "20261216T07",
-      "temp": "8.8",
-      "hr": "95.7",
-      "velvien": "2.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.3",
-      "dirvieng": "149.5"
-    },
-    {
-      "hloc": "20261216T08",
-      "temp": "9.8",
-      "hr": "92.5",
-      "velvien": "1.7",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "1.6",
-      "dirvieng": "144.2"
-    },
-    {
-      "hloc": "20261216T09",
-      "temp": "11.6",
-      "hr": "86.1",
-      "velvien": "2.2",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "1.8",
-      "dirvieng": "86.9"
-    },
-    {
-      "hloc": "20261216T10",
-      "temp": "13.1",
-      "hr": "80.5",
-      "velvien": "4.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "61.5"
-    },
-    {
-      "hloc": "20261216T11",
-      "temp": "14.6",
-      "hr": "74.1",
-      "velvien": "5.1",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "55.9"
-    },
-    {
-      "hloc": "20261216T12",
-      "temp": "15.7",
-      "hr": "69.0",
-      "velvien": "6.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "43.9"
-    },
-    {
-      "hloc": "20261216T13",
-      "temp": "15.7",
-      "hr": "69.9",
-      "velvien": "6.9",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.3",
-      "dirvieng": "42.0"
-    },
-    {
-      "hloc": "20261216T14",
-      "temp": "15.3",
-      "hr": "72.1",
-      "velvien": "6.1",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "43.2"
-    },
-    {
-      "hloc": "20261216T15",
-      "temp": "15.2",
-      "hr": "73.9",
-      "velvien": "5.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "40.0"
-    },
-    {
-      "hloc": "20261216T16",
-      "temp": "14.5",
-      "hr": "77.7",
-      "velvien": "5.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "38.6"
-    },
-    {
-      "hloc": "20261216T17",
-      "temp": "13.3",
-      "hr": "85.6",
-      "velvien": "4.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "3.2",
-      "dirvieng": "46.4"
-    },
-    {
-      "hloc": "20261216T18",
-      "temp": "11.5",
-      "hr": "92.2",
-      "velvien": "1.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "118.2"
-    },
-    {
-      "hloc": "20261216T19",
-      "temp": "11.7",
-      "hr": "89.5",
-      "velvien": "2.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.2",
-      "dirvieng": "182.8"
-    },
-    {
-      "hloc": "20261216T20",
-      "temp": "11.6",
-      "hr": "87.9",
-      "velvien": "2.5",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "1.1",
-      "dirvieng": "227.7"
-    },
-    {
-      "hloc": "20261216T21",
-      "temp": "11.0",
-      "hr": "88.4",
-      "velvien": "5.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "218.3"
-    },
-    {
-      "hloc": "20261216T22",
-      "temp": "11.1",
-      "hr": "86.8",
+      "hloc": "20261215T16",
+      "temp": "7.7",
+      "hr": "94.8",
       "velvien": "5.4",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "223.4"
+      "raf": "6.1",
+      "dirvieng": "89.0"
     },
     {
-      "hloc": "20261216T23",
-      "temp": "11.2",
-      "hr": "84.7",
-      "velvien": "6.3",
-      "desciel": "Medio nublado",
+      "hloc": "20261215T17",
+      "temp": "7.5",
+      "hr": "96.0",
+      "velvien": "4.7",
+      "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "4.3",
-      "dirvieng": "230.2"
+      "raf": "5.0",
+      "dirvieng": "81.5"
     },
     {
-      "hloc": "20261217T00",
-      "temp": "11.1",
-      "hr": "83.7",
-      "velvien": "5.2",
-      "desciel": "Medio nublado",
+      "hloc": "20261215T18",
+      "temp": "7.2",
+      "hr": "97.1",
+      "velvien": "4.3",
+      "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "239.7"
+      "raf": "4.7",
+      "dirvieng": "86.8"
     },
     {
-      "hloc": "20261217T01",
-      "temp": "10.9",
-      "hr": "84.3",
-      "velvien": "6.3",
-      "desciel": "Medio nublado",
+      "hloc": "20261215T19",
+      "temp": "7.3",
+      "hr": "96.9",
+      "velvien": "4.2",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "5.5",
+      "dirvieng": "97.3"
+    },
+    {
+      "hloc": "20261215T20",
+      "temp": "7.3",
+      "hr": "97.2",
+      "velvien": "4.6",
+      "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "5.4",
-      "dirvieng": "224.5"
+      "dirvieng": "93.8"
     },
     {
-      "hloc": "20261217T02",
-      "temp": "11.1",
-      "hr": "81.2",
+      "hloc": "20261215T21",
+      "temp": "7.4",
+      "hr": "97.1",
+      "velvien": "4.0",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "5.8",
+      "dirvieng": "113.5"
+    },
+    {
+      "hloc": "20261215T22",
+      "temp": "7.5",
+      "hr": "97.1",
+      "velvien": "3.3",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.7",
+      "dirvieng": "112.1"
+    },
+    {
+      "hloc": "20261215T23",
+      "temp": "7.7",
+      "hr": "97.0",
+      "velvien": "3.3",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.7",
+      "dirvieng": "116.5"
+    },
+    {
+      "hloc": "20261216T00",
+      "temp": "7.8",
+      "hr": "97.3",
+      "velvien": "3.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.0",
+      "dirvieng": "105.1"
+    },
+    {
+      "hloc": "20261216T01",
+      "temp": "7.8",
+      "hr": "97.1",
+      "velvien": "2.6",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.3",
+      "dirvieng": "102.1"
+    },
+    {
+      "hloc": "20261216T02",
+      "temp": "7.9",
+      "hr": "96.8",
+      "velvien": "2.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.2",
+      "dirvieng": "115.5"
+    },
+    {
+      "hloc": "20261216T03",
+      "temp": "7.9",
+      "hr": "96.7",
+      "velvien": "2.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.2",
+      "dirvieng": "106.1"
+    },
+    {
+      "hloc": "20261216T04",
+      "temp": "8.0",
+      "hr": "96.8",
+      "velvien": "2.3",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "125.1"
+    },
+    {
+      "hloc": "20261216T05",
+      "temp": "8.2",
+      "hr": "96.4",
+      "velvien": "2.5",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.2",
+      "dirvieng": "135.3"
+    },
+    {
+      "hloc": "20261216T06",
+      "temp": "8.3",
+      "hr": "96.0",
+      "velvien": "2.5",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.0",
+      "dirvieng": "133.7"
+    },
+    {
+      "hloc": "20261216T07",
+      "temp": "8.4",
+      "hr": "95.5",
+      "velvien": "2.7",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "1.8",
+      "dirvieng": "176.7"
+    },
+    {
+      "hloc": "20261216T08",
+      "temp": "9.6",
+      "hr": "92.0",
+      "velvien": "1.2",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "1.9",
+      "dirvieng": "135.1"
+    },
+    {
+      "hloc": "20261216T09",
+      "temp": "11.5",
+      "hr": "84.7",
+      "velvien": "2.7",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.0",
+      "dirvieng": "112.5"
+    },
+    {
+      "hloc": "20261216T10",
+      "temp": "13.7",
+      "hr": "76.8",
+      "velvien": "4.6",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "58.7"
+    },
+    {
+      "hloc": "20261216T11",
+      "temp": "15.3",
+      "hr": "70.6",
       "velvien": "5.8",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "4.0",
-      "dirvieng": "228.2"
+      "dirvieng": "55.4"
+    },
+    {
+      "hloc": "20261216T12",
+      "temp": "15.8",
+      "hr": "69.2",
+      "velvien": "6.5",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.2",
+      "dirvieng": "48.2"
+    },
+    {
+      "hloc": "20261216T13",
+      "temp": "15.5",
+      "hr": "71.6",
+      "velvien": "5.5",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "47.8"
+    },
+    {
+      "hloc": "20261216T14",
+      "temp": "16.6",
+      "hr": "67.8",
+      "velvien": "7.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.0",
+      "dirvieng": "37.6"
+    },
+    {
+      "hloc": "20261216T15",
+      "temp": "16.0",
+      "hr": "71.6",
+      "velvien": "6.5",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.2",
+      "dirvieng": "41.0"
+    },
+    {
+      "hloc": "20261216T16",
+      "temp": "15.2",
+      "hr": "76.1",
+      "velvien": "6.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.2",
+      "dirvieng": "45.5"
+    },
+    {
+      "hloc": "20261216T17",
+      "temp": "13.5",
+      "hr": "86.4",
+      "velvien": "3.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "56.9"
+    },
+    {
+      "hloc": "20261216T18",
+      "temp": "11.6",
+      "hr": "94.5",
+      "velvien": "1.7",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.2",
+      "dirvieng": "104.9"
+    },
+    {
+      "hloc": "20261216T19",
+      "temp": "11.7",
+      "hr": "92.7",
+      "velvien": "2.1",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "2.2",
+      "dirvieng": "193.7"
+    },
+    {
+      "hloc": "20261216T20",
+      "temp": "11.8",
+      "hr": "91.8",
+      "velvien": "4.6",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "4.1",
+      "dirvieng": "217.5"
+    },
+    {
+      "hloc": "20261216T21",
+      "temp": "12.3",
+      "hr": "88.4",
+      "velvien": "4.4",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.2",
+      "dirvieng": "216.5"
+    },
+    {
+      "hloc": "20261216T22",
+      "temp": "12.2",
+      "hr": "87.6",
+      "velvien": "4.4",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "225.2"
+    },
+    {
+      "hloc": "20261216T23",
+      "temp": "11.8",
+      "hr": "88.8",
+      "velvien": "3.3",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.2",
+      "dirvieng": "228.6"
+    },
+    {
+      "hloc": "20261217T00",
+      "temp": "11.4",
+      "hr": "90.2",
+      "velvien": "2.8",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "238.2"
+    },
+    {
+      "hloc": "20261217T01",
+      "temp": "11.3",
+      "hr": "90.2",
+      "velvien": "4.0",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.0",
+      "dirvieng": "217.4"
+    },
+    {
+      "hloc": "20261217T02",
+      "temp": "11.0",
+      "hr": "90.7",
+      "velvien": "2.5",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.6",
+      "dirvieng": "225.0"
     },
     {
       "hloc": "20261217T03",
-      "temp": "10.7",
-      "hr": "82.3",
-      "velvien": "4.2",
+      "temp": "10.5",
+      "hr": "92.3",
+      "velvien": "2.7",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "3.3",
-      "dirvieng": "247.9"
+      "raf": "3.6",
+      "dirvieng": "228.3"
     },
     {
       "hloc": "20261217T04",
-      "temp": "10.2",
-      "hr": "84.4",
-      "velvien": "5.1",
+      "temp": "10.3",
+      "hr": "92.8",
+      "velvien": "3.4",
       "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "5.0",
-      "dirvieng": "233.7"
+      "raf": "4.0",
+      "dirvieng": "235.8"
     },
     {
       "hloc": "20261217T05",
-      "temp": "10.1",
-      "hr": "83.9",
-      "velvien": "4.3",
+      "temp": "10.0",
+      "hr": "93.1",
+      "velvien": "1.6",
       "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "3.6",
-      "dirvieng": "236.4"
+      "raf": "2.9",
+      "dirvieng": "245.1"
     },
     {
       "hloc": "20261217T06",
-      "temp": "9.9",
-      "hr": "84.6",
-      "velvien": "4.7",
+      "temp": "9.7",
+      "hr": "93.8",
+      "velvien": "3.0",
       "desciel": "Medio nublado",
       "probprec": "0.0",
       "raf": "4.3",
-      "dirvieng": "214.8"
+      "dirvieng": "208.6"
     },
     {
       "hloc": "20261217T07",
-      "temp": "9.9",
-      "hr": "84.3",
-      "velvien": "5.0",
-      "desciel": "Medio nublado",
+      "temp": "9.6",
+      "hr": "93.5",
+      "velvien": "3.7",
+      "desciel": "Despejado",
       "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "225.6"
+      "raf": "4.4",
+      "dirvieng": "209.6"
     },
     {
       "hloc": "20261217T08",
-      "temp": "12.0",
-      "hr": "78.3",
-      "velvien": "1.6",
+      "temp": "11.6",
+      "hr": "86.2",
+      "velvien": "1.8",
       "desciel": "Poco nuboso",
       "probprec": "0.0",
-      "raf": "1.5",
-      "dirvieng": "195.3"
+      "raf": "1.8",
+      "dirvieng": "175.1"
     },
     {
       "hloc": "20261217T09",
-      "temp": "14.0",
-      "hr": "73.4",
-      "velvien": "4.9",
-      "desciel": "Poco nuboso",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "53.0"
-    },
-    {
-      "hloc": "20261217T10",
-      "temp": "15.8",
-      "hr": "68.4",
-      "velvien": "6.3",
+      "temp": "13.7",
+      "hr": "77.3",
+      "velvien": "4.7",
       "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "2.2",
-      "dirvieng": "52.0"
+      "dirvieng": "58.0"
+    },
+    {
+      "hloc": "20261217T10",
+      "temp": "15.1",
+      "hr": "71.8",
+      "velvien": "7.5",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "3.6",
+      "dirvieng": "53.0"
     },
     {
       "hloc": "20261217T11",
-      "temp": "17.0",
-      "hr": "65.8",
-      "velvien": "9.3",
+      "temp": "16.0",
+      "hr": "70.5",
+      "velvien": "8.9",
       "desciel": "Poco nuboso",
       "probprec": "0.0",
-      "raf": "4.3",
-      "dirvieng": "47.0"
+      "raf": "4.4",
+      "dirvieng": "55.7"
     },
     {
       "hloc": "20261217T12",
-      "temp": "17.5",
-      "hr": "65.7",
-      "velvien": "10.9",
+      "temp": "16.7",
+      "hr": "69.9",
+      "velvien": "10.4",
       "desciel": "Poco nuboso",
       "probprec": "0.0",
       "raf": "5.1",
-      "dirvieng": "48.5"
+      "dirvieng": "44.4"
     },
     {
       "hloc": "20261217T13",
-      "temp": "17.6",
-      "hr": "67.5",
-      "velvien": "11.7",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "5.4",
-      "dirvieng": "50.0"
-    },
-    {
-      "hloc": "20261217T14",
-      "temp": "16.9",
-      "hr": "72.7",
-      "velvien": "10.7",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "53.6"
-    },
-    {
-      "hloc": "20261217T15",
-      "temp": "16.0",
-      "hr": "79.7",
+      "temp": "16.8",
+      "hr": "71.2",
       "velvien": "10.6",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "6.2",
-      "dirvieng": "51.6"
+      "raf": "5.0",
+      "dirvieng": "52.5"
+    },
+    {
+      "hloc": "20261217T14",
+      "temp": "16.2",
+      "hr": "75.6",
+      "velvien": "10.3",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.7",
+      "dirvieng": "51.4"
+    },
+    {
+      "hloc": "20261217T15",
+      "temp": "15.4",
+      "hr": "81.9",
+      "velvien": "9.7",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "5.8",
+      "dirvieng": "53.3"
     },
     {
       "hloc": "20261217T16",
-      "temp": "14.3",
-      "hr": "90.3",
-      "velvien": "8.9",
+      "temp": "13.6",
+      "hr": "91.5",
+      "velvien": "8.2",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "7.9",
-      "dirvieng": "52.1"
+      "raf": "7.7",
+      "dirvieng": "48.4"
     },
     {
       "hloc": "20261217T17",
-      "temp": "13.1",
-      "hr": "96.2",
-      "velvien": "6.6",
+      "temp": "12.6",
+      "hr": "97.7",
+      "velvien": "6.1",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "6.5",
-      "dirvieng": "57.0"
+      "raf": "7.2",
+      "dirvieng": "61.2"
     },
     {
       "hloc": "20261217T18",
-      "temp": "12.3",
-      "hr": "98.3",
+      "temp": "12.2",
+      "hr": "98.6",
       "velvien": "4.5",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "4.8",
-      "dirvieng": "63.9"
+      "raf": "5.4",
+      "dirvieng": "63.7"
     },
     {
       "hloc": "20261217T19",
       "temp": "12.0",
-      "hr": "98.1",
-      "velvien": "3.2",
+      "hr": "98.2",
+      "velvien": "3.6",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "58.8"
+      "raf": "4.7",
+      "dirvieng": "67.8"
     },
     {
       "hloc": "20261217T20",
-      "temp": "11.9",
-      "hr": "98.0",
-      "velvien": "2.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "1.4",
-      "dirvieng": "51.2"
-    },
-    {
-      "hloc": "20261217T21",
-      "temp": "11.9",
-      "hr": "96.9",
-      "velvien": "1.4",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "0.8",
-      "dirvieng": "97.0"
-    },
-    {
-      "hloc": "20261217T22",
       "temp": "12.0",
-      "hr": "95.5",
-      "velvien": "0.9",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "1.1",
-      "dirvieng": "147.8"
-    },
-    {
-      "hloc": "20261217T23",
-      "temp": "12.2",
-      "hr": "93.7",
-      "velvien": "1.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "0.8",
-      "dirvieng": "155.7"
-    },
-    {
-      "hloc": "20261218T00",
-      "temp": "11.7",
-      "hr": "95.6",
-      "velvien": "0.3",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "1.1",
-      "dirvieng": "121.6"
-    },
-    {
-      "hloc": "20261218T01",
-      "temp": "11.4",
-      "hr": "95.7",
-      "velvien": "1.9",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "1.5",
-      "dirvieng": "218.1"
-    },
-    {
-      "hloc": "20261218T02",
-      "temp": "11.5",
-      "hr": "94.2",
-      "velvien": "3.0",
-      "desciel": "Cielo nublado",
-      "probprec": "0.0",
-      "raf": "2.5",
-      "dirvieng": "230.6"
-    },
-    {
-      "hloc": "20261218T03",
-      "temp": "11.0",
-      "hr": "94.2",
-      "velvien": "4.0",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "2.9",
-      "dirvieng": "226.2"
-    },
-    {
-      "hloc": "20261218T04",
-      "temp": "10.7",
-      "hr": "93.9",
-      "velvien": "4.2",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "3.3",
-      "dirvieng": "232.4"
-    },
-    {
-      "hloc": "20261218T05",
-      "temp": "10.6",
-      "hr": "93.2",
-      "velvien": "5.4",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "4.4",
-      "dirvieng": "227.7"
-    },
-    {
-      "hloc": "20261218T06",
-      "temp": "10.6",
-      "hr": "92.2",
-      "velvien": "5.6",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "4.4",
-      "dirvieng": "227.2"
-    },
-    {
-      "hloc": "20261218T07",
-      "temp": "10.6",
-      "hr": "91.8",
-      "velvien": "5.5",
-      "desciel": "Poco nuboso",
-      "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "231.7"
-    },
-    {
-      "hloc": "20261218T08",
-      "temp": "12.5",
-      "hr": "86.1",
-      "velvien": "3.9",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "4.0",
-      "dirvieng": "220.9"
-    },
-    {
-      "hloc": "20261218T09",
-      "temp": "14.9",
-      "hr": "77.3",
-      "velvien": "1.8",
-      "desciel": "Medio nublado",
-      "probprec": "0.0",
-      "raf": "3.3",
-      "dirvieng": "133.5"
-    },
-    {
-      "hloc": "20261218T10",
-      "temp": "17.0",
-      "hr": "69.0",
-      "velvien": "2.7",
+      "hr": "97.7",
+      "velvien": "3.1",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "3.7",
-      "dirvieng": "76.3"
+      "dirvieng": "90.1"
+    },
+    {
+      "hloc": "20261217T21",
+      "temp": "12.0",
+      "hr": "97.6",
+      "velvien": "2.6",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "59.6"
+    },
+    {
+      "hloc": "20261217T22",
+      "temp": "11.8",
+      "hr": "98.3",
+      "velvien": "1.8",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "1.8",
+      "dirvieng": "123.6"
+    },
+    {
+      "hloc": "20261217T23",
+      "temp": "11.8",
+      "hr": "97.6",
+      "velvien": "1.7",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "1.1",
+      "dirvieng": "149.7"
+    },
+    {
+      "hloc": "20261218T00",
+      "temp": "11.8",
+      "hr": "96.9",
+      "velvien": "0.7",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "1.5",
+      "dirvieng": "184.7"
+    },
+    {
+      "hloc": "20261218T01",
+      "temp": "11.3",
+      "hr": "96.8",
+      "velvien": "1.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "235.1"
+    },
+    {
+      "hloc": "20261218T02",
+      "temp": "11.2",
+      "hr": "95.6",
+      "velvien": "3.3",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "220.9"
+    },
+    {
+      "hloc": "20261218T03",
+      "temp": "11.1",
+      "hr": "94.3",
+      "velvien": "3.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.2",
+      "dirvieng": "228.8"
+    },
+    {
+      "hloc": "20261218T04",
+      "temp": "11.1",
+      "hr": "93.6",
+      "velvien": "3.3",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.6",
+      "dirvieng": "228.5"
+    },
+    {
+      "hloc": "20261218T05",
+      "temp": "11.0",
+      "hr": "92.9",
+      "velvien": "4.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.9",
+      "dirvieng": "216.6"
+    },
+    {
+      "hloc": "20261218T06",
+      "temp": "10.9",
+      "hr": "91.8",
+      "velvien": "5.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.6",
+      "dirvieng": "225.3"
+    },
+    {
+      "hloc": "20261218T07",
+      "temp": "10.8",
+      "hr": "90.6",
+      "velvien": "5.6",
+      "desciel": "Poco nuboso",
+      "probprec": "0.0",
+      "raf": "3.6",
+      "dirvieng": "223.8"
+    },
+    {
+      "hloc": "20261218T08",
+      "temp": "12.8",
+      "hr": "85.3",
+      "velvien": "3.9",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "2.6",
+      "dirvieng": "221.8"
+    },
+    {
+      "hloc": "20261218T09",
+      "temp": "15.4",
+      "hr": "76.7",
+      "velvien": "1.4",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "1.5",
+      "dirvieng": "78.8"
+    },
+    {
+      "hloc": "20261218T10",
+      "temp": "16.9",
+      "hr": "72.0",
+      "velvien": "4.6",
+      "desciel": "Medio nublado",
+      "probprec": "0.0",
+      "raf": "2.2",
+      "dirvieng": "38.3"
     },
     {
       "hloc": "20261218T11",
-      "temp": "19.2",
-      "hr": "60.9",
-      "velvien": "6.0",
-      "desciel": "Cielo nublado",
+      "temp": "18.6",
+      "hr": "65.7",
+      "velvien": "7.0",
+      "desciel": "Medio nublado",
       "probprec": "0.0",
-      "raf": "4.1",
-      "dirvieng": "52.4"
+      "raf": "2.9",
+      "dirvieng": "43.0"
     },
     {
       "hloc": "20261218T12",
       "temp": "19.7",
-      "hr": "61.2",
-      "velvien": "9.9",
+      "hr": "62.8",
+      "velvien": "9.2",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
-      "raf": "4.7",
-      "dirvieng": "44.3"
+      "raf": "4.4",
+      "dirvieng": "43.2"
     },
     {
       "hloc": "20261218T13",
-      "temp": "19.6",
-      "hr": "64.8",
-      "velvien": "11.2",
+      "temp": "19.9",
+      "hr": "64.6",
+      "velvien": "11.0",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "5.8",
+      "dirvieng": "40.9"
+    },
+    {
+      "hloc": "20261218T14",
+      "temp": "19.2",
+      "hr": "70.7",
+      "velvien": "11.4",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "5.8",
+      "dirvieng": "45.7"
+    },
+    {
+      "hloc": "20261218T15",
+      "temp": "18.0",
+      "hr": "77.7",
+      "velvien": "10.5",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "6.6",
+      "dirvieng": "43.8"
+    },
+    {
+      "hloc": "20261218T16",
+      "temp": "16.3",
+      "hr": "86.8",
+      "velvien": "9.0",
       "desciel": "Cielo nublado",
       "probprec": "0.0",
       "raf": "6.5",
-      "dirvieng": "41.2"
+      "dirvieng": "45.8"
+    },
+    {
+      "hloc": "20261218T17",
+      "temp": "14.8",
+      "hr": "94.1",
+      "velvien": "6.8",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "5.8",
+      "dirvieng": "47.5"
+    },
+    {
+      "hloc": "20261218T18",
+      "temp": "13.9",
+      "hr": "98.2",
+      "velvien": "4.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.7",
+      "dirvieng": "43.2"
+    },
+    {
+      "hloc": "20261218T19",
+      "temp": "13.7",
+      "hr": "98.1",
+      "velvien": "3.0",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.2",
+      "dirvieng": "46.9"
+    },
+    {
+      "hloc": "20261218T20",
+      "temp": "13.6",
+      "hr": "97.4",
+      "velvien": "1.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.6",
+      "dirvieng": "31.4"
+    },
+    {
+      "hloc": "20261218T21",
+      "temp": "13.5",
+      "hr": "96.4",
+      "velvien": "1.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.3",
+      "dirvieng": "289.3"
+    },
+    {
+      "hloc": "20261218T22",
+      "temp": "13.5",
+      "hr": "93.9",
+      "velvien": "0.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.2",
+      "dirvieng": "234.9"
+    },
+    {
+      "hloc": "20261218T23",
+      "temp": "13.3",
+      "hr": "92.6",
+      "velvien": "0.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.5",
+      "dirvieng": "277.3"
+    },
+    {
+      "hloc": "20261219T00",
+      "temp": "12.1",
+      "hr": "95.0",
+      "velvien": "1.8",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.2",
+      "dirvieng": "238.4"
+    },
+    {
+      "hloc": "20261219T01",
+      "temp": "11.9",
+      "hr": "94.5",
+      "velvien": "2.6",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.0",
+      "dirvieng": "229.9"
+    },
+    {
+      "hloc": "20261219T02",
+      "temp": "11.6",
+      "hr": "93.9",
+      "velvien": "3.2",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.7",
+      "dirvieng": "228.9"
+    },
+    {
+      "hloc": "20261219T03",
+      "temp": "11.6",
+      "hr": "93.0",
+      "velvien": "2.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "4.4",
+      "dirvieng": "219.5"
+    },
+    {
+      "hloc": "20261219T04",
+      "temp": "11.7",
+      "hr": "92.4",
+      "velvien": "2.3",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.3",
+      "dirvieng": "193.8"
+    },
+    {
+      "hloc": "20261219T05",
+      "temp": "11.8",
+      "hr": "92.3",
+      "velvien": "1.8",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "1.9",
+      "dirvieng": "127.2"
+    },
+    {
+      "hloc": "20261219T06",
+      "temp": "11.7",
+      "hr": "94.4",
+      "velvien": "1.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.5",
+      "dirvieng": "113.7"
+    },
+    {
+      "hloc": "20261219T07",
+      "temp": "11.8",
+      "hr": "96.3",
+      "velvien": "2.5",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "2.5",
+      "dirvieng": "67.9"
+    },
+    {
+      "hloc": "20261219T08",
+      "temp": "12.2",
+      "hr": "96.9",
+      "velvien": "3.2",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "3.6",
+      "dirvieng": "64.8"
+    },
+    {
+      "hloc": "20261219T09",
+      "temp": "12.3",
+      "hr": "97.3",
+      "velvien": "4.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "5.1",
+      "dirvieng": "82.8"
+    },
+    {
+      "hloc": "20261219T10",
+      "temp": "12.6",
+      "hr": "97.2",
+      "velvien": "4.9",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "5.8",
+      "dirvieng": "62.1"
+    },
+    {
+      "hloc": "20261219T11",
+      "temp": "12.8",
+      "hr": "97.4",
+      "velvien": "6.1",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "7.9",
+      "dirvieng": "62.7"
+    },
+    {
+      "hloc": "20261219T12",
+      "temp": "12.8",
+      "hr": "98.0",
+      "velvien": "7.0",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "9.0",
+      "dirvieng": "56.7"
+    },
+    {
+      "hloc": "20261219T13",
+      "temp": "12.4",
+      "hr": "98.8",
+      "velvien": "8.2",
+      "desciel": "Cielo nublado",
+      "probprec": "0.0",
+      "raf": "12.3",
+      "dirvieng": "55.4"
     }
   ]
 }
